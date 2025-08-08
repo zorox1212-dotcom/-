@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>موقع أكواد خصم - Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>موقع أكواد خصم - نسخة تجريبية</h1>
+    <div class="controls">
+      <button id="toggleAdmin">دخول كمسؤول</button>
+      <input id="search" placeholder="ابحث باسم المتجر أو الكود..." />
+      <select id="filterCategory"><option value="">كل الفئات</option></select>
+      <select id="filterSort">
+        <option value="new">الأحدث</option>
+        <option value="popular">الأكثر استخدامًا</option>
+        <option value="discount_desc">نسبة الخصم - تنازلي</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section class="add-code">
+      <h2>أضف كود خصم</h2>
+      <form id="addForm">
+        <label>اسم المتجر<input id="store" required/></label>
+        <label>الكود<input id="code" required/></label>
+        <label>نسبة الخصم (%)<input id="discount" type="number" min="0" max="100" /></label>
+        <label>رابط المتجر<input id="link" type="url" /></label>
+        <label>الفئة<input id="category" placeholder="أزياء، إلكترونيات..." /></label>
+        <label>شرح / ملاحظات<textarea id="notes"></textarea></label>
+        <div class="row">
+          <label><input type="checkbox" id="submitAsUser" /> أضف كم مستخدم (بحاجة لمراجعة)</label>
+          <button type="submit">أضف الكود</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="codes-list">
+      <h2>الأكواد</h2>
+      <div id="codes"></div>
+    </section>
+  </main>
+
+  <footer>
+    هذه نسخة تجريبية - تعمل محليًا وتخزن البيانات في متصفحك.
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
